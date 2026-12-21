@@ -1,5 +1,5 @@
 [versions]
-asset = "2.0.1"
+asset = "2.1.0"
 cron = "2.1.0"
 cache = "3.0.1"
 cors = "2.1.0"
